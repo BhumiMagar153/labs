@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>promise</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+            const checkEven= new Promise((resolve, reject) => {
+                let num=4;
+                if(num%2===0){
+                resolve("this is even numbers");
+                
+                    }else{
+                        reject("number is not even");
+                    }
+                });
+            checkEven
+                .then(message=>{
+                    console.log(message);
+                },
+                (error)=>console.log(error));
+                
+        </script type>
+    </body>
+</html>

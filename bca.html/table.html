@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=1, initial-scale=1.0">
+            <title>Document</title>
+        </head>
+            <body>
+                <div id="table-content">
+                    
+                </div>
+                <input type="button" onclick="generateTable();" value="Gnererate">
+                <script type="text/javascript">
+                    const generateTable=()=>{
+                        let content=`
+                        
+                            <table border="1">
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Address</th>
+                                </tr>
+                                <tr>
+                                    <td>sneha</td>
+                                    <td>dhangadhi</td>
+                                </tr>
+                                <tr>
+                                    <td>lalita </td>
+                                    <td>doti</td>
+                                </tr>
+                            </table>`;
+                            document.getElementById("table-content").innerHTML=content;
+                    }
+                </script>
+            </body>
+    </html>

@@ -1,0 +1,49 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=1, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <form action="" method="get">
+            <label>usermane</label>
+             <input type="text" name="usermane" id="username">
+            <br/>
+            <label>password</label>
+
+            <input type="text" name="password" id="password">
+            <br/>
+            <input type="submit" value="validate" onclick="return validate();">
+        </form>
+        <script type="text/javascript">
+            function validate()
+
+            {
+                var usermane=document.getElementById('username').value;
+                var password=document.getElementById('password').value;
+                let pattern=new RegExp("^(?=.*[A-Z]).+$");
+
+
+                if(usermane==""){
+                    alert("username is repuired");
+                    return false;
+                }
+                if(username.length<=4){
+                    alert("name is not validate.");
+                    return false;
+                }
+                if(password==""){
+                    alert('password is repuired');
+                    return false;
+                }
+                if (password.length <= 8 || !pattern.test(password)){
+                    alert("password is not validate. 11");
+                    return false;
+                }
+
+            }
+        </script>
+
+    </body>
+    </html>

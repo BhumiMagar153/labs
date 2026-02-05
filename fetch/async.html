@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link herf="async.css" rel="stylesheet">
+</head>
+<body>
+    <div id="product"></div>
+    <script type="text/javascript">
+        function fetchproduct(){
+            fetch('https://fakestoreapi.com/products')
+            .then(res=>res.json())            
+            .then(data=>{
+               var content="<div class='container'>";
+                data.forEach((product)=>{
+                    content += "div class='items'>";
+                    content += "<img src='"+product.image+"' width='200px'>";
+                    content +="<h2>"+product.title+"</h2>";
+                    content +="<h3>"+product.price+"</h3>";
+                    content +="</div>"; 
+                 } )
+                content += "<div>";
+                    document.getElementById("product").innerHTML=content;
+
+            });
+            console.log("test");
+        }
+        fetchproduct();
+    </script>
+</body>
+</html>
